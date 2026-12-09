@@ -1,0 +1,20 @@
+title: "The Motion of a Small Charged Black Hole in Electrovacuum: A First-Order Derivation, Second-Order Structure, and an Exact-Solution Test"
+authors:
+  - Dong Zhang
+abstract: "We derive the motion of a small nonspinning black hole of mass M and charge q in a general electrovacuum background from the Einstein–Maxwell field equations, including the electromagnetic and gravitational self-forces and their coupling. We use a Gralla–Wald-type one-parameter family of solutions and matched asymptotic expansions. At every nearzone order, the equations involve the same linear operator on a Reissner–Nordström (RN) background, and its solvability conditions successively determine the motion at leading, first, and second order. At first order, the charged black hole obeys the test-particle Lorentz-force equation linearized about the worldline, with the metric and electromagnetic perturbations replaced by Detweiler–Whiting regular fields. This form had previously been adopted as a prescription or obtained under renormalization assumptions. We derive it from first principles. We also show that, at this order, the near zone generates no local force of its own: all local terms in the Zimmerman–Poisson equation come from the regular field. At second order, we show exactly in M and q that a charged black hole has no induced dipole in a uniform external field, and that its motion retains the test-body form in the total field minus the singular field displaced with the worldline. To our knowledge, this is the first derivation of the second-order equation of motion of a small charged black hole in a general electrovacuum background of coupled Einstein–Maxwell theory, and we write it out explicitly in accelerated Fermi coordinates. In vacuum, the near-zone calculation establishes this directly. In general electrovacuum, it rules out any cross coupling of the body’s own field with static uniform background electric and magnetic fields and acceleration, while cross terms with time derivatives first appear beyond the order that determines second-order motion. Background-only local terms depend on the choice of singular-field split. Finally, we express the Alekseev–Belinski equilibrium solution for two RN sources entirely in terms of invariants and expand it in the size of the small black hole. This gives a split-independent invariant and a test of the regular-field rule: the first-order result is confirmed for static configurations, the second-order equation closes exactly in the Majumdar–Papapetrou (MP) limit with an MP-adapted split, while a residual remains away from extremality, and in the static test-body approximation the near-extremal limit reveals no new leading-order structure."
+comments: 66 pages, 5 figure, 9 tables
+primary_subject: General Relativity and Quantum Cosmology
+subjects:
+  - Classical Physics
+formal:
+  system: Lean 4 + Mathlib
+  scope: the algebraic steps of the derivation (94 formal statements)
+  url: https://github.com/dongzhang84/classical_particles/tree/main/lean
+vibe:
+  agents:
+    - Claude Code
+versions:
+  - date: 2026-12-09T01:28:57Z
+    file: v1.pdf
+    sha256: 3fc75a595443a77a68b024bba63d63ee94fbca140831498345ad75895d8360bc
+    pages: 66
