@@ -85,8 +85,9 @@ async function analyzePdf(file) {
   if (m) abstract = join(m[1]);
 
   const count = (re) => new Set([...all.matchAll(re)].map((x) => x[1])).size;
-  const figures = count(/^(?:Figure|FIGURE|Fig\.)\s+([A-Z]?\d+)[.:]/gm);
-  const tables = count(/^(?:Table|TABLE)\s+([A-Z]?\d+)[.:]/gm);
+  // 和在线后台（src/admin/pdf.js）同一规则：图注不要求在行首，只认编号后跟冒号或句点再跟空白
+  const figures = count(/(?:Figure|FIGURE|Fig\.)\s+([A-Z]?\d+)[.:](?=\s)/g);
+  const tables = count(/(?:Table|TABLE)\s+([A-Z]?\d+)[.:](?=\s)/g);
   const comments = [pages && plural(pages, 'page'), figures && plural(figures, 'figure'), tables && plural(tables, 'table')]
     .filter(Boolean).join(', ');
   return { pages, title, author: metaAuthor, abstract, comments, figures, tables };

@@ -46,8 +46,10 @@ export async function analyzePdf(pdfjs, bytes) {
     if (m) abstract = join(m[1]);
 
     const count = (re) => new Set([...all.matchAll(re)].map((x) => x[1])).size;
-    const figures = count(/^\s*(?:Figure|FIGURE|Fig\.)\s+([A-Z]?\d+)[.:]/gm);
-    const tables = count(/^\s*(?:Table|TABLE)\s+([A-Z]?\d+)[.:]/gm);
+    // 图注不要求在行首：矢量图里的文字标注会和图注接在同一行，甚至粘在一起（"chargesFigure 1:"）。
+    // 只认"编号后跟冒号或句点再跟空白"的写法，正文引用（"Fig. 2"、"Figure 1 shows"）不会被算进来。
+    const figures = count(/(?:Figure|FIGURE|Fig\.)\s+([A-Z]?\d+)[.:](?=\s)/g);
+    const tables = count(/(?:Table|TABLE)\s+([A-Z]?\d+)[.:](?=\s)/g);
     const comments = [pages && plural(pages, 'page'), figures && plural(figures, 'figure'), tables && plural(tables, 'table')]
       .filter(Boolean).join(', ');
     return { pages, title, author: metaAuthor, abstract, comments, figures, tables };
