@@ -7,9 +7,9 @@ A personal arXiv-style archive for my vibe research papers. Built with [Astro](h
 - Changes: [CHANGELOG.md](CHANGELOG.md)
 - Online admin setup: [docs/online-admin.md](docs/online-admin.md)
 
-## 现状（2026-11-27）
+## 现状（2026-12-08）
 
-已上线，共 5 篇论文。主要功能：
+已上线，共 6 篇论文。主要功能：
 
 - **编号和版本**：永久编号 `dongxiv:YYMM.NNNN`，版本 `vN`；已发布的 PDF 不能替换，每次构建都会核对 SHA-256。
 - **页面**：首页（按学科浏览、Most recent、按日期分组的全部论文）、学科页、摘要页和各版本页、About、Atom 订阅（页脚）、sitemap、404。

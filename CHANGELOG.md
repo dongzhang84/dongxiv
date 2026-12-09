@@ -2,6 +2,8 @@
 
 ## 2026-12-08
 
+- **发布第 6 篇**：dongxiv:2612.0001v1，The Motion of a Small Charged Black Hole in Electrovacuum（在线后台发布）。主学科 General Relativity and Quantum Cosmology，交叉 Classical Physics，Formal proof 为 Lean 4 + Mathlib（94 formal statements），源码指向 classical_particles 仓库的 `lean/`。
+- **2612.0001 的元数据修正**：Comments 的 "5 figure" 改为 "5 figures"，摘要里被抽文字时去掉连字符的 "nearzone" 改回 "near-zone"。只改 meta.yaml，PDF 和版本不变。线上已核对。
 - **图表计数不再要求图注在行首**：矢量图里的文字标注会被抽成正文，和后面的图注接在同一行，甚至粘在一起（例如 "chargesFigure 1:"），原规则 `^Figure N:` 因此漏数。带电黑洞那篇 5 个图只认出 1 个。两个后台（在线 `src/admin/pdf.js`、本地 `admin/server.mjs`）改为同一规则：只认 "Figure/Fig./Table + 编号 + 冒号或句点 + 空白"，不管前面是什么。正文引用（"Fig. 2"、"Figure 1 shows"）后面不跟冒号，不会算进来，计数仍按编号去重。回归：已上线 5 篇的结果与原来完全相同，新论文为 5 个图、9 个表，两个后台一致。
 
 ## 2026-11-27
