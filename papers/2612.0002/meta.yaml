@@ -1,0 +1,17 @@
+title: "Dark Matter Review Series. Part I. Why We Need Dark Matter: Astrophysical Evidence"
+authors:
+  - Dong Zhang
+abstract: "About 84% of the matter in the Universe neither emits nor absorbs light and is detected only through its gravity. This paper is the first of a three-part review, asking from the astronomical point of view why we believe that this dark matter exists. We review the evidence in order of scale and epoch. We begin with the rotation curves of spiral galaxies and the kinematics of elliptical and dwarf galaxies and of the Milky Way, which also give the local dark matter density. We then turn to the masses of galaxy clusters from galaxy dynamics, X-rays and gravitational lensing, including the Bullet Cluster, and to the early Universe: the baryon density from Big Bang nucleosynthesis, the acoustic peaks of the cosmic microwave background and the growth of cosmic structure, which rules out hot dark matter such as neutrinos. These probes rely on different physics, yet they agree quantitatively on a single component with density $\\Omega_ch^2=0.120$, more than five times that of baryons. This component is non-baryonic, cold or at most slightly warm, nearly collisionless, dark and stable. Next we state the standard dark matter paradigm and examine its alternatives: baryonic dark matter, primordial black holes and modified gravity, including modified Newtonian dynamics (MOND) and its relativistic extensions. Baryonic dark matter and modified gravity cannot account for all the evidence, and primordial black holes survive only in the asteroid-mass window, where they behave as cold dark matter. The success of MOND on galactic scales nevertheless remains a real puzzle. We conclude with a portrait of the observed properties of dark matter, a discussion of open questions, and an outlook on the search for its nature."
+comments: 102 pages, 17 figures, 18 tables
+primary_subject: Cosmology and Nongalactic Astrophysics
+subjects:
+  - Astrophysics of Galaxies
+  - High Energy Physics - Phenomenology
+vibe:
+  agents:
+    - Claude Code
+versions:
+  - date: 2026-12-11T03:19:33Z
+    file: v1.pdf
+    sha256: dc4116576d8e510f564157ed06a89785afa14e5c9878f9e77fc8db43147671d5
+    pages: 102
